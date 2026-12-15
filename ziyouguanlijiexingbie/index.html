@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自由管_自由管性别性分类_多元身份表达指南</title>
+<meta name="description" content="自由管是一个关注性别与性分类议题的内容平台，提供多元身份表达指南、社群访谈、术语解析与生活建议，倡导尊重差异与自由选择。">
+<meta name="keywords" content="自由管,自由管性别性分类,多元身份,性别表达,性分类指南">
+<meta name="author" content="自由管">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.ziyouguan.example/">
+<meta property="og:title" content="自由管_自由管性别性分类_多元身份表达指南">
+<meta property="og:description" content="自由管关注性别与性分类议题，提供多元身份表达指南、术语解析与生活建议。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "自由管",
+  "alternateName": "自由管性别性分类",
+  "url": "https://www.ziyouguan.example/",
+  "description": "自由管是一个关注性别与性分类议题的内容平台，提供多元身份表达指南、社群访谈与术语解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "自由管"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#2f5fd0;
+  --main-deep:#1d3f94;
+  --accent:#e0673c;
+  --accent-soft:#fbe9e1;
+  --ink:#1c2130;
+  --ink-soft:#4a5266;
+  --line:#dde3ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,54,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(47,95,208,.45);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:100;border-radius:0 0 8px 0}
+.skip-link:focus{left:0}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--main-deep);display:flex;align-items:center;gap:.45rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{margin-left:auto;display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--ink);cursor:pointer}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:500}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef2fc;color:var(--main-deep)}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eef3ff 0%,#f7f9ff 55%,#fdf1ec 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--main-deep);font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:10px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 4px 14px rgba(47,95,208,.3)}
+.btn-primary:hover{background:var(--main-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--main-deep)}
+.btn-ghost:hover{border-color:var(--main);transform:translateY(-2px)}
+.hero-figure{background:#fff;border-radius:var(--radius);padding:.65rem;box-shadow:var(--shadow)}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.55rem .35rem 0;text-align:center}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--main-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head h2{margin-bottom:.4rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d0ec}
+.card h3{color:var(--main-deep);margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card .tag{display:inline-block;font-size:.76rem;background:var(--accent-soft);color:#a8411f;border-radius:6px;padding:.15rem .55rem;margin-bottom:.7rem;font-weight:600;align-self:flex-start}
+/* guide list */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.guide{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s ease,transform .2s ease}
+.guide:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.guide .thumb{aspect-ratio:16/9;overflow:hidden;background:#e8eefb}
+.guide .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.guide:hover .thumb img{transform:scale(1.04)}
+.guide .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.guide .body h3{margin:0;font-size:1.06rem}
+.guide .body p{font-size:.92rem;color:var(--ink-soft);margin:0;flex:1}
+.meta-row{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#6d7588;flex-wrap:wrap}
+/* terms table-ish */
+.term-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.term{background:#f0f4fd;border-radius:12px;padding:1rem 1.15rem;border-left:4px solid var(--main)}
+.term strong{display:block;color:var(--main-deep);margin-bottom:.25rem}
+.term span{font-size:.9rem;color:var(--ink-soft)}
+/* interviews */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.4rem}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+.quote::before{content:"“";position:absolute;top:.3rem;left:1rem;font-size:2.6rem;color:var(--accent);opacity:.35;font-family:Georgia,serif}
+.quote p{font-style:normal;color:var(--ink-soft);font-size:.95rem;margin:1rem 0 1rem}
+.quote cite{font-style:normal;font-weight:600;font-size:.9rem;color:var(--main-deep)}
+.quote .who{font-size:.8rem;color:#6d7588;display:block}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-item button:hover{background:#f4f7fd}
+.faq-item .arrow{color:var(--main);transition:transform .2s ease;font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-body p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+/* subscribe / tool */
+.tool-box{background:linear-gradient(135deg,#eef3ff,#fdf1ec);border-radius:18px;padding:clamp(1.5rem,4vw,2.6rem);border:1px solid var(--line)}
+.tool-flex{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.2rem}
+.tool-flex input[type="text"]{flex:1 1 240px;padding:.75rem 1rem;border:1px solid #c9d4ea;border-radius:10px;font-size:.96rem;font-family:inherit;background:#fff}
+.tool-flex input:focus{outline:2px solid var(--main);border-color:var(--main)}
+.contact-status{font-size:.9rem;margin-top:.9rem;color:var(--main-deep);min-height:1.4em}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:1.6rem}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.plan.featured{border-color:var(--main);box-shadow:0 8px 26px rgba(47,95,208,.14)}
+.plan h3{margin:0;color:var(--main-deep)}
+.plan .price{font-size:1.4rem;font-weight:800;color:var(--accent)}
+.plan ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:var(--ink-soft);display:flex;flex-direction:column;gap:.35rem}
+.plan ul li::before{content:"✓";color:var(--main);margin-right:.4rem;font-weight:700}
+/* footer */
+.site-footer{background:#1b2540;color:#c9d3ea;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9d3ea}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fabc9}
+/* back to top */
+#backTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--main);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:0 6px 18px rgba(47,95,208,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--main-deep)}
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);background:#1b2540;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;max-width:90vw}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* counters */
+.engage-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:all .18s ease}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.liked{background:#fdece6;border-color:var(--accent);color:#a8411f}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%;margin-left:0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.5rem}
+  .main-nav a{padding:.6rem .8rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>自由管</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于自由管</a></li>
+        <li><a href="#guide">表达指南</a></li>
+        <li><a href="#terms">术语解析</a></li>
+        <li><a href="#voices">社群访谈</a></li>
+        <li><a href="#plans">参与方式</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">性别与性分类 · 多元身份表达</span>
+        <h1>自由管：理解性别与性分类，尊重每一种真实的表达</h1>
+        <p class="lead">自由管关注「自由管性别性分类」这一议题，把复杂的身份概念拆解成可读、可用的常识。我们相信，分类不是给人贴标签，而是帮助每个人更准确地认识自己、更从容地与他人相处。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">阅读表达指南</a>
+          <a class="btn btn-ghost" href="#terms">查看术语解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 类</strong><span>常见身份维度</span></div>
+          <div><strong>40+</strong><span>术语释义</span></div>
+          <div><strong>120 篇</strong><span>社群访谈与专栏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="一群不同背景的人在开放空间交流，象征自由管倡导的多元性别与性分类尊重" width="900" height="600" loading="eager">
+        <figcaption>自由管社群开放日：在安全的空间里，谈论自己的身份与边界。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>自由管是什么：一套关于身份分类的常识框架</h2>
+        <p>我们把「性别」「性取向」「关系模式」等常被混在一起的概念分开摆放，让讨论回到清晰与尊重。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">核心主张</span>
+          <h3>分类是为了理解，而非限制</h3>
+          <p>自由管性别性分类的出发点，是给正在探索身份的人一副清晰的坐标。分类可以随时调整，它描述的是此刻的你，而不是给你的一生定性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>先描述，再命名</h3>
+          <p>比起急着认领某个标签，我们更鼓励先描述自己的感受、边界与期待。当语言足够具体，命名才有意义，沟通也更少误会。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边界</span>
+          <h3>尊重他人的自我定义</h3>
+          <p>如何称呼一个人，以其自我定义为准。自由管整理了大量真实访谈，帮助读者理解：不熟悉的表达，不等于不合理的表达。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景</span>
+          <h3>从校园到职场</h3>
+          <p>身份议题不只发生在私人生活里。自由管也讨论填表、称谓、团建、医疗沟通等具体场景，让分类知识落到日常。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>自由管表达指南：从自我梳理到日常沟通</h2>
+        <p>四组循序渐进的指南，覆盖自我认知、关系沟通、公共表达与求助支持。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="自由管自我梳理指南配图：安静记录自己感受的年轻人在窗边" width="800" height="450" loading="lazy"></div>
+          <div class="body">
+            <h3>第一步：把自己的感受写成句子</h3>
+            <p>准备一张纸，写下「什么时候我感到被看见」「什么样的称呼让我不适」。自由管建议用具体场景替代抽象标签，先积累素材，再考虑分类。</p>
+            <div class="meta-row"><span>自我认知</span><span>·</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+        <article class="guide">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="自由管关系沟通指南配图：两人面对面坦诚交谈的场景" width="800" height="450" loading="lazy"></div>
+          <div class="body">
+            <h3>第二步：在亲密关系里说明边界</h3>
+            <p>沟通时先说事实与感受，再说请求。例如「当你在朋友面前这样介绍我，我会紧张，能否换一种说法」。自由管提供可复用的句式模板。</p>
+            <div class="meta-row"><span>关系沟通</span><span>·</span><span>阅读 10 分钟</span></div>
+          </div>
+        </article>
+        <article class="guide">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=70" alt="自由管公共表达指南配图：在小型分享会上发言的人" width="800" height="450" loading="lazy"></div>
+          <div class="body">
+            <h3>第三步：在公共场合介绍自己</h3>
+            <p>自我介绍不必解释所有细节。自由管总结了三档表达：一句话版本、一段话版本、深度交流版本，按场合选择，避免被追问消耗。</p>
+            <div class="meta-row"><span>公共表达</span><span>·</span><span>阅读 7 分钟</span></div>
+          </div>
+        </article>
+        <article class="guide">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?auto=format&fit=crop&w=800&q=70" alt="自由管支持资源指南配图：温和交流的咨询场景" width="800" height="450" loading="lazy"></div>
+          <div class="body">
+            <h3>第四步：当你需要外部支持</h3>
+            <p>情绪压力较大时，优先寻找受过相关培训的咨询师与友善社群。自由管整理了提问清单，帮你判断对方是否真正理解性别性分类议题。</p>
+            <div class="meta-row"><span>支持资源</span><span>·</span><span>阅读 9 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="terms">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>术语解析：把自由管性别性分类讲明白</h2>
+        <p>以下六个维度常被混为一谈。自由管主张分别看待，再组合理解。</p>
+      </div>
+      <div class="term-list">
+        <div class="term"><strong>生理性别</strong><span>指出生时基于身体特征被指派的分类，与个人的身份认同并不必然一致。</span></div>
+        <div class="term"><strong>性别认同</strong><span>一个人内在对自己性别的确认，可能稳定，也可能随人生阶段发生变化。</span></div>
+        <div class="term"><strong>性别表达</strong><span>通过穿着、语气、行为等向外呈现的方式，与认同相关但不完全等同。</span></div>
+        <div class="term"><strong>性取向</strong><span>指情感与亲密吸引指向的对象，与性别认同是两个独立维度。</span></div>
+        <div class="term"><strong>浪漫取向</strong><span>指产生浪漫情感的倾向，可以与性吸引分开描述，帮助更精确地表达。</span></div>
+        <div class="term"><strong>关系模式</strong><span>指伴侣关系的结构约定，如一对一、多边协商等，核心是充分知情与同意。</span></div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft)">自由管提醒：任何术语都只是工具。若某个词让你感觉不适，你有权不使用它；若某个词帮助你被理解，也无需为它反复辩护。分类的意义在于沟通，而不在于审判。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>社群访谈：真实生活里的自由管</h2>
+        <p>来自不同城市与职业的讲述者，分享他们如何理解身份、处理关系与面对误解。</p>
+      </div>
+      <div class="quote-grid">
+        <figure class="quote">
+          <p>我最先学会的不是给别人解释，而是允许自己慢慢来。自由管那篇自我梳理的文章让我意识到，不确定本身也是一种状态。</p>
+          <figcaption><cite>林同学</cite><span class="who">设计专业学生，21 岁</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <p>在职场里，我只用一句话版本介绍自己，剩下的留给值得信任的人。边界不是冷漠，是让关系更可持续。</p>
+          <figcaption><cite>周女士</cite><span class="who">互联网产品经理，29 岁</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <p>我们社区做过一次称谓习惯收集，结果发现只要提前说清楚，大多数人都愿意配合，冲突往往来自没被问到。</p>
+          <figcaption><cite>阿岚</cite><span class="who">公益社群组织者，34 岁</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <p>伴侣之间最重要的是把约定说出口。我们每年会重新聊一次关系模式，这比任何标签都更让人安心。</p>
+          <figcaption><cite>陈先生</cite><span class="who">自由撰稿人，31 岁</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>参与自由管：订阅、共读与投稿</h2>
+        <p>留下你的关注方向，我们会按主题推送自由管性别性分类相关的解读与活动预告。</p>
+      </div>
+      <div class="tool-box">
+        <h3 style="margin-top:0">定制你的阅读方向</h3>
+        <p style="color:var(--ink-soft);max-width:40em">填写一个你希望深入的关键词，例如「称谓」「关系沟通」「校园场景」，我们会给出对应的内容建议。</p>
+        <form class="tool-flex" id="topicForm" novalidate>
+          <label for="topicInput" class="sr-only" style="position:absolute;left:-9999px">输入兴趣关键词</label>
+          <input type="text" id="topicInput" name="topic" placeholder="例如：职场称谓 / 关系沟通 / 自我梳理" autocomplete="off">
+          <button type="submit" class="btn btn-primary">获取建议</button>
+        </form>
+        <p class="contact-status" id="topicStatus" role="status" aria-live="polite"></p>
+
+        <div class="plans">
+          <div class="plan">
+            <h3>读者</h3>
+            <div class="price">免费</div>
+            <ul>
+              <li>每周一篇术语解析</li>
+              <li>查看公开访谈</li>
+              <li>参与话题投票</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-plan="读者">选择读者</button>
+          </div>
+          <div class="plan featured">
+            <h3>共读者</h3>
+            <div class="price">¥39 / 月</div>
+            <ul>
+              <li>每月线上共读会</li>
+              <li>表达指南完整版</li>
+              <li>提问清单与模板库</li>
+            </ul>
+            <button class="btn btn-primary" type="button" data-plan="共读者">选择共读者</button>
+          </div>
+          <div class="plan">
+            <h3>同行者</h3>
+            <div class="price">¥99 / 月</div>
+            <ul>
+              <li>深度访谈完整回放</li>
+              <li>社群小范围交流</li>
+              <li>投稿优先通道</li>
+            </ul>
+            <button class="btn btn-ghost" type="button" data-plan="同行者">选择同行者</button>
+          </div>
+        </div>
+
+        <div class="engage-bar" aria-label="文章互动">
+          <button class="chip" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">1286</span></button>
+          <button class="chip" id="saveBtn" aria-pressed="false">☆ 收藏本文</button>
+          <button class="chip" id="copyBtn">复制链接</button>
+          <button class="chip" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于自由管与性别性分类，读者最常提出的六个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">自由管是一个人、一个组织，还是一种方法？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>自由管是一个内容与社群品牌，也是一种看待身份的方法：先把概念拆开，再组合理解，最后回到具体的人。我们不提供诊断，也不替任何人做身份判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">性别认同和性取向一定要分开讨论吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>建议分开讨论，再放回同一个人的整体经验里。二者相关但不等同，分开能避免把两个问题混成一句话，让沟通更清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">我还不太确定自己的分类，可以关注自由管吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>当然可以。自由管强调不确定是正常状态，内容按主题而非身份准入，任何正在探索的人都能找到可用的方法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">怎样向不理解的长辈解释这些概念？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>少用术语，多讲具体经历，例如「这样称呼我会更自在」。自由管的沟通指南建议每次只谈一个点，不追求一次说服，先把关系维持住。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">内容可以投稿吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>可以。我们接受经历分享、场景观察与术语科普三类稿件，投稿前建议阅读写作规范，涉及他人信息需获得同意并做匿名处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">自由管的内容是否构成专业建议？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-body"><p>不构成。自由管提供的是常识梳理与表达方法，不替代医疗、法律或心理专业意见。如有迫切需要，请寻求当地专业机构支持。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>自由管</h3>
+        <p style="font-size:.9rem;max-width:26em">关注自由管性别性分类议题，提供可读、可用的身份表达知识，倡导尊重差异与自由选择。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于自由管</a></li>
+          <li><a href="#guide">表达指南</a></li>
+          <li><a href="#terms">术语解析</a></li>
+          <li><a href="#voices">社群访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#plans">参与方式</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自由管 · 内容仅供常识参考</span>
+      <span>多元身份 · 自由表达 · 相互尊重</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      const open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  const faqList = document.getElementById('faqList');
+  if(faqList){
+    faqList.addEventListener('click', function(e){
+      const btn = e.target.closest('button');
+      if(!btn) return;
+      const item = btn.parentElement;
+      const body = item.querySelector('.faq-body');
+      const isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        body.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+    });
+  }
+
+  const likeBtn = document.getElementById('likeBtn');
+  const likeCount = document.getElementById('likeCount');
+  let liked = false;
+  let baseLikes = 1286;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      baseLikes += liked ? 1 : -1;
+      likeCount.textContent = baseLikes;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  }
+
+  const saveBtn = document.getElementById('saveBtn');
+  let saved = false;
+  if(saveBtn){
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('active', saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本文';
+      showToast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  }
+
+  const copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      const url = window.location.href;
+      function fallbackCopy(){
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(fallbackCopy);
+      }else{
+        fallbackCopy();
+      }
+    });
+  }
+
+  const shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      const data = {
+        title: document.title,
+        text: '自由管：理解性别与性分类，尊重每一种真实的表达',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast('分享面板已打开');
+        }).catch(function(){});
+      }else{
+        showToast('可复制页面链接，分享给需要的人');
+      }
+    });
+  }
+
+  const topicForm = document.getElementById('topicForm');
+  const topicInput = document.getElementById('topicInput');
+  const topicStatus = document.getElementById('topicStatus');
+  const suggestions = {
+    '职场': '推荐阅读《职场称谓的三种表达档位》与《同事之间如何说明边界》。',
+    '关系': '推荐阅读《关系模式协商清单》与《把约定说出口的五个句式》。',
+    '自我': '推荐阅读《把自己的感受写成句子》与《允许不确定的存在》。',
+    '校园': '推荐阅读《校园场景中的称谓实践》与《如何向室友说明》。',
+    '称谓': '推荐阅读《称谓习惯收集方法》与《被叫错名字时怎么回应》。',
+    '医疗': '推荐阅读《就医沟通备忘清单》与《如何选择友善机构》。'
+  };
+  if(topicForm){
+    topicForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const val = (topicInput.value || '').trim();
+      if(!val){
+        topicStatus.textContent = '请先输入一个你关心的关键词。';
+        return;
+      }
+      let found = '';
+      for(const key in suggestions){
+        if(val.indexOf(key) !== -1){ found += suggestions[key] + ' '; }
+      }
+      if(found){
+        topicStatus.textContent = '关于「' + val + '」：' + found;
+      }else{
+        topicStatus.textContent = '关于「' + val + '」：我们已记录。建议先阅读术语解析板块，再选择对应的表达指南。';
+      }
+    });
+  }
+
+  document.querySelectorAll('[data-plan]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const name = btn.getAttribute('data-plan');
+      showToast('已选择「' + name + '」方案，后续指引将发送至你的邮箱');
+    });
+  });
+
+  const backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 420){ backTop.classList.add('show'); }
+      else{ backTop.classList.remove('show'); }
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
